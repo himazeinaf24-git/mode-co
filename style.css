@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    margin-top: 10px;
+}
+li{
+    cursor: pointer;
+    display: inline;
+    padding: 6px;
+}
+
+
+li:hover{
+    color: gray;
+}
+
+select{
+    margin-left: 94%;
+}
+
+.searshbar{
+    text-align: center;
+}
+
+input{
+    width: 50%;
+    padding: 10px;
+    margin-top: 20px;
+    
+}
+
+.one{
+    margin-top: 30px;
+    max-width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+
+.product{
+    margin-top: 30px;
+    display: flex;
+}
+
+.box{
+    width:auto;
+    height: auto;
+    cursor: pointer;
+}
+.box:hover{
+    color: gray;
+}
+
+.content{
+    margin-top: 40px;
+    display: flex;
+
+}
+
+.online{
+    margin-left: 38%;
+}
+
+a{
+    cursor: pointer;
+}
+
+a:hover{
+      color: gray;
+}
+
+.links{
+    display: inline;
+    text-align: center;
+    
+    
+}
+
+.follow{
+    margin-top: 10px;
+    padding: 5px;
+}
+svg{
+    margin: 5px;
+    margin-top: 5px;
+    
+}
